@@ -1,7 +1,7 @@
 
 package com.mycompany.arbolbinario;
 
-public class ArbolBinario {
+public class ArbolBinario { //Clase principal
 
     public static void main(String[] args) {
 
